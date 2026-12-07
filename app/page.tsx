@@ -7,7 +7,7 @@ export default function Home() {
       <p className="mb-4"><i>
         now: a coordination system to co-imagine futures through discovery and play
       </i></p>
-      <a href="https://discord.com/invite/m28JKSR6m5">join system</a>
+      <a href="https://discord.com/invite/m28JKSR6m5">enter network</a>
     </div>
   );
 }
